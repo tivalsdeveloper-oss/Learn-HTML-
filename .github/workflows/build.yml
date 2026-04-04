@@ -1,0 +1,30 @@
+name: Build Play Store AAB
+on: [push]
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+jobs:
+  android-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install Cordova
+        run: npm install -g cordova
+      - name: Build AAB
+        run: |
+          cordova create build_folder com.tivals.learnhtml "LearnHTML"
+          cp index.html build_folder/www/
+          cp config.xml build_folder/
+          # Ensure icon exists or use a placeholder
+          wget https://cdn-icons-png.flaticon.com/512/9439/9439198.png -O build_folder/icon.png
+          cd build_folder
+          cordova platform add android
+          cordova build android --release -- --bundle
+      - name: Upload AAB
+        uses: actions/upload-artifact@v4
+        with:
+          name: Learn-HTML-Bundle
+          path: build_folder/platforms/android/app/build/outputs/bundle/release/app-release.aab

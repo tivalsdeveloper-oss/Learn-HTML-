@@ -1,4 +1,4 @@
-name: Build Play Store AAB
+name: Build Android APK
 on: [push]
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
@@ -13,19 +13,19 @@ jobs:
           node-version: 22
       - name: Install Cordova
         run: npm install -g cordova
-      - name: Build AAB
+      - name: Build APK
         run: |
           cordova create build_folder com.tivals.learnhtml "LearnHTML"
           cp index.html build_folder/www/
           cp config.xml build_folder/
-          cp icon.png build_folder/
-          # Ensure icon exists or use a placeholder
-          wget https://cdn-icons-png.flaticon.com/512/9439/9439198.png -O build_folder/icon.png
+          # Download the icon we chose earlier
+          wget https://cdn-icons-png.flaticon.com/512/10260/10260532.png -O build_folder/icon.png
           cd build_folder
           cordova platform add android
-          cordova build android --release -- --bundle
-      - name: Upload AAB
+          # This command creates the .apk file
+          cordova build android --debug
+      - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: Learn-HTML-Bundle
-          path: build_folder/platforms/android/app/build/outputs/bundle/release/app-release.aab
+          name: Learn-HTML-APK
+          path: build_folder/platforms/android/app/build/outputs/apk/debug/app-debug.apk

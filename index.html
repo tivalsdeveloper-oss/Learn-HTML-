@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Master HTML Study Guide - Full</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 30px; line-height: 1.6; background-color: #fff; color: #222; }
+h1, h2, h3 { color: #1a73e8; page-break-after: avoid; }
+code { background-color: #e8e8e8; padding: 2px 5px; border-radius: 4px; }
+pre { background-color: #e8e8e8; padding: 10px; border-radius: 5px; overflow-x: auto; page-break-inside: avoid; }
+table { border-collapse: collapse; width: 100%; margin-bottom: 20px; page-break-inside: auto; }
+table, th, td { border: 1px solid #aaa; }
+th, td { padding: 8px; text-align: left; }
+footer { margin-top: 50px; text-align: center; font-size: 0.9em; color: #555; }
+.page-break { page-break-before: always; }
+@media print {
+    body { margin: 20mm; }
+    .page-break { page-break-before: always; }
+    footer { position: fixed; bottom: 10mm; }
+}
+</style>
+</head>
+<body>
+
+<h1>Master HTML Study Guide</h1>
+<p>Learn HTML from beginner to advanced with examples, tips, and best practices.</p>
+
+<!-- AdSense Ad #1: Top -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1867980598753266"
+     crossorigin="anonymous"></script>
+<ins class="adsbygoogle"
+     style="display:block; margin: 20px 0;"
+     data-ad-client="ca-pub-1867980598753266"
+     data-ad-slot="7362430981"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+
+<!-- Lesson 1 -->
+<h2>Lesson 1: Introduction to HTML</h2>
+<pre>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;My First Webpage&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Hello, World!&lt;/h1&gt;
+    &lt;p&gt;This is my first webpage using HTML.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+<ul>
+<li><code>&lt;!DOCTYPE html&gt;</code>: Declares HTML5</li>
+<li><code>&lt;html&gt;</code>: Root element</li>
+<li><code>&lt;head&gt;</code>: Meta information</li>
+<li><code>&lt;title&gt;</code>: Browser tab title</li>
+<li><code>&lt;body&gt;</code>: Visible content</li>
+<li><code>&lt;h1&gt;</code>: Header</li>
+<li><code>&lt;p&gt;</code>: Paragraph</li>
+</ul>
+
+<div class="page-break"></div>
+
+<!-- Lesson 2 -->
+<h2>Lesson 2: HTML Elements & Tags</h2>
+<pre>&lt;tagname&gt;Content&lt;/tagname&gt;</pre>
+<h3>Common Tags</h3>
+<table>
+<tr><th>Tag</th><th>Purpose</th></tr>
+<tr><td>&lt;h1&gt; to &lt;h6&gt;</td><td>Headings</td></tr>
+<tr><td>&lt;p&gt;</td><td>Paragraph</td></tr>
+<tr><td>&lt;a href="URL"&gt;</td><td>Link</td></tr>
+<tr><td>&lt;img src="image.jpg" alt="desc"&gt;</td><td>Image</td></tr>
+<tr><td>&lt;ul&gt;/&lt;ol&gt;/&lt;li&gt;</td><td>Lists</td></tr>
+<tr><td>&lt;div&gt;</td><td>Container</td></tr>
+<tr><td>&lt;span&gt;</td><td>Inline container</td></tr>
+</table>
+
+<h3>Example: Links, Images, Lists</h3>
+<pre>
+&lt;h2&gt;My Favorite Websites&lt;/h2&gt;
+&lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://www.google.com"&gt;Google&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://www.wikipedia.org"&gt;Wikipedia&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;My Favorite Animal&lt;/h2&gt;
+&lt;img src="cat.jpg" alt="A cute cat"&gt;
+</pre>
+
+<div class="page-break"></div>
+
+<!-- Lesson 3 -->
+<h2>Lesson 3: Attributes</h2>
+<pre>
+&lt;a href="https://www.example.com" target="_blank"&gt;Visit Example&lt;/a&gt;
+&lt;img src="cat.jpg" alt="A cute cat" width="300"&gt;
+</pre>
+<ul>
+<li><code>href</code>: Link URL</li>
+<li><code>target="_blank"</code>: Open in new tab</li>
+<li><code>src</code>: Image source</li>
+<li><code>alt</code>: Image description</li>
+<li><code>width/height</code>: Image size</li>
+</ul>
+
+<!-- Lesson 4 -->
+<h2>Lesson 4: HTML Forms</h2>
+<pre>
+&lt;form action="/submit" method="post"&gt;
+    &lt;label for="name"&gt;Name:&lt;/label&gt;
+    &lt;input type="text" id="name" name="name"&gt;
+
+    &lt;label for="email"&gt;Email:&lt;/label&gt;
+    &lt;input type="email" id="email" name="email"&gt;
+
+    &lt;input type="submit" value="Send"&gt;
+&lt;/form&gt;
+</pre>
+
+<div class="page-break"></div>
+
+<!-- Lesson 5 -->
+<h2>Lesson 5: Semantic HTML</h2>
+<pre>
+&lt;header&gt;
+    &lt;h1&gt;My Website&lt;/h1&gt;
+    &lt;nav&gt;
+        &lt;a href="#"&gt;Home&lt;/a&gt;
+        &lt;a href="#"&gt;About&lt;/a&gt;
+    &lt;/nav&gt;
+&lt;/header&gt;
+</pre>
+
+<!-- AdSense Ad #2: Middle -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1867980598753266"
+     crossorigin="anonymous"></script>
+<ins class="adsbygoogle"
+     style="display:block; margin: 20px 0;"
+     data-ad-client="ca-pub-1867980598753266"
+     data-ad-slot="7362430981"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+
+<div class="page-break"></div>
+
+<!-- Lesson 6 -->
+<h2>Lesson 6: HTML Tables</h2>
+<pre>
+&lt;table&gt;
+    &lt;tr&gt;
+        &lt;th&gt;Name&lt;/th&gt;
+        &lt;th&gt;Age&lt;/th&gt;
+        &lt;th&gt;City&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Alice&lt;/td&gt;
+        &lt;td&gt;25&lt;/td&gt;
+        &lt;td&gt;New York&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;
+</pre>
+
+<!-- Lesson 7 -->
+<h2>Lesson 7: Multimedia (Audio & Video)</h2>
+<pre>
+&lt;audio controls&gt;
+    &lt;source src="song.mp3" type="audio/mpeg"&gt;
+    Your browser does not support the audio element.
+&lt;/audio&gt;
+
+&lt;video width="400" controls&gt;
+    &lt;source src="video.mp4" type="video/mp4"&gt;
+    Your browser does not support the video tag.
+&lt;/video&gt;
+</pre>
+
+<!-- Lesson 8 -->
+<h2>Lesson 8: Iframes</h2>
+<pre>
+&lt;iframe src="https://www.example.com" width="600" height="400"&gt;
+    &lt;p&gt;Your browser does not support iframes.&lt;/p&gt;
+&lt;/iframe&gt;
+</pre>
+
+<div class="page-break"></div>
+
+<!-- Lesson 9 -->
+<h2>Lesson 9: HTML5 Form Features & Validation</h2>
+<pre>
+&lt;form&gt;
+    &lt;label for="email"&gt;Email:&lt;/label&gt;
+    &lt;input type="email" id="email" name="email" required&gt;
+
+    &lt;label for="age"&gt;Age (18-99):&lt;/label&gt;
+    &lt;input type="number" id="age" name="age" min="18" max="99" required&gt;
+
+    &lt;input type="submit" value="Submit"&gt;
+&lt;/form&gt;
+</pre>
+
+<!-- Lesson 10 -->
+<h2>Lesson 10: HTML Canvas (Basics)</h2>
+<pre>
+&lt;canvas id="myCanvas" width="200" height="100" style="border:1px solid #000000;"&gt;
+Your browser does not support canvas.
+&lt;/canvas&gt;
+
+&lt;script&gt;
+var c = document.getElementById("myCanvas");
+var ctx = c.getContext("2d");
+ctx.fillStyle = "#FF0000";
+ctx.fillRect(20, 20, 150, 50);
+&lt;/script&gt;
+</pre>
+
+<!-- AdSense Ad #3: Before footer -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1867980598753266"
+     crossorigin="anonymous"></script>
+<ins class="adsbygoogle"
+     style="display:block; margin: 20px 0;"
+     data-ad-client="ca-pub-1867980598753266"
+     data-ad-slot="7362430981"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+
+<h2>Best Practices & Tips</h2>
+<ul>
+<li>Use semantic tags for SEO and accessibility.</li>
+<li>Keep HTML well-indented.</li>
+<li>Use <code>alt</code> for all images.</li>
+<li>Test pages on multiple browsers.</li>
+<li>Combine HTML with CSS & JS for interactivity.</li>
+</ul>
+
+<footer>
+Powered by TivalsDeveloper
+</footer>
+
+</body>
+</html>
